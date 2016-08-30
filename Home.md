@@ -17,7 +17,7 @@ Yoda is a mentoring service for young professionals in tech wishing to reach out
 # Testing (in local)
 run all tests
 
-`gulp test`
+`npm test`
 
 run single test(*.js)
 
